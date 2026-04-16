@@ -1,0 +1,11 @@
+class JDSarvesh{
+  fun S(s:String):String{
+    return "Hello ${s}"
+  }
+}
+
+fun main(){
+  val obj = JDSarvesh()
+  val s = obj.S("Sarvesh JD")
+  println(s)
+}
